@@ -1,0 +1,2 @@
+# i had to call it a night i have a docs appt.  
+Get-EventLog -hyonl System -After$February 14, 2023 11:26:16 PM[Environment]::("C:\Users<hyonl>\Desktop")("Desktop")Join-Path-("C:\Users<hyonl>\Desktop")"last_24.txt"("C:\Users<username>\Desktop")
